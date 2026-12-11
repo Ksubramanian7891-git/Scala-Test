@@ -1,0 +1,16 @@
+{
+	"name": "Vivek7891",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "74746ba6-9985-482e-9844-65316a46d698",
+		"tenantId": "2cb367e8-3f90-4fd4-b504-eb9b1ebd754c"
+	}
+}
